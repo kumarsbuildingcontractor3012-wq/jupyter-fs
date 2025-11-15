@@ -46,7 +46,7 @@ importers:
         version: 4.4.10(react@18.3.1)
       '@lumino/algorithm':
         specifier: ^2.0.3
-        version: 2.0.3
+        version: 2.0.4
       '@lumino/commands':
         specifier: ^2.3.2
         version: 2.3.2
@@ -982,8 +982,8 @@ packages:
     peerDependencies:
       react: ^18.2.0
 
-  '@lumino/algorithm@2.0.3':
-    resolution: {integrity: sha512-DIcF7cIrGEC1Wh8DNjdwaL7IdcNs4Jj1VjO/90oHefeQPszKgc6DSfCxvbQiRanKR6tl/JL7tq4ZRPZES2oVAA==}
+  '@lumino/algorithm@2.0.4':
+    resolution: {integrity: sha512-gddBhESPqu25KWLeAK9Kz8tS9Ph7P45i0CNG7Ia4XMhK9PHLtTsBdJTC9jP+MqhbzC8zDT/4ekvYRV9ojRPj7Q==}
 
   '@lumino/application@2.4.4':
     resolution: {integrity: sha512-sAWiNY0mJckQA/Q8Ul4yAwgTcm/kWN7c2YHXUMUgLbuEhZ/l0V0bU9LAXiYOPcrUJFt0OaEyzipL8YeRMpwMgw==}
@@ -5189,7 +5189,7 @@ snapshots:
       '@jupyterlab/statedb': 4.4.10
       '@jupyterlab/translation': 4.4.10(react@18.3.1)
       '@jupyterlab/ui-components': 4.4.10(react@18.3.1)
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/application': 2.4.4
       '@lumino/commands': 2.3.2
       '@lumino/coreutils': 2.2.1
@@ -5215,7 +5215,7 @@ snapshots:
       '@jupyterlab/statusbar': 4.4.10
       '@jupyterlab/translation': 4.4.10(react@18.3.1)
       '@jupyterlab/ui-components': 4.4.10(react@18.3.1)
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/commands': 2.3.2
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
@@ -5233,7 +5233,7 @@ snapshots:
 
   '@jupyterlab/builder@4.4.10':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/application': 2.4.4
       '@lumino/commands': 2.3.2
       '@lumino/coreutils': 2.2.1
@@ -5314,7 +5314,7 @@ snapshots:
       '@jupyterlab/statusbar': 4.4.10
       '@jupyterlab/translation': 4.4.10(react@18.3.1)
       '@jupyterlab/ui-components': 4.4.10(react@18.3.1)
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
       '@lumino/messaging': 2.0.3
@@ -5339,7 +5339,7 @@ snapshots:
       '@jupyterlab/services': 7.4.10(react@18.3.1)
       '@jupyterlab/translation': 4.4.10(react@18.3.1)
       '@jupyterlab/ui-components': 4.4.10(react@18.3.1)
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
       '@lumino/messaging': 2.0.3
@@ -5362,7 +5362,7 @@ snapshots:
       '@jupyterlab/statusbar': 4.4.10
       '@jupyterlab/translation': 4.4.10(react@18.3.1)
       '@jupyterlab/ui-components': 4.4.10(react@18.3.1)
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
       '@lumino/domutils': 2.0.3
@@ -5386,7 +5386,7 @@ snapshots:
 
   '@jupyterlab/observables@5.4.10':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
       '@lumino/messaging': 2.0.3
@@ -5458,7 +5458,7 @@ snapshots:
   '@jupyterlab/statusbar@4.4.10':
     dependencies:
       '@jupyterlab/ui-components': 4.4.10(react@18.3.1)
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
       '@lumino/messaging': 2.0.3
@@ -5489,7 +5489,7 @@ snapshots:
       '@jupyterlab/observables': 5.4.10
       '@jupyterlab/rendermime-interfaces': 3.12.10
       '@jupyterlab/translation': 4.4.10(react@18.3.1)
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/commands': 2.3.2
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
@@ -5508,7 +5508,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@lumino/algorithm@2.0.3': {}
+  '@lumino/algorithm@2.0.4': {}
 
   '@lumino/application@2.4.4':
     dependencies:
@@ -5518,11 +5518,11 @@ snapshots:
 
   '@lumino/collections@2.0.3':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
 
   '@lumino/commands@2.3.2':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
       '@lumino/domutils': 2.0.3
@@ -5532,7 +5532,7 @@ snapshots:
 
   '@lumino/coreutils@2.2.1':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
 
   '@lumino/disposable@2.1.4':
     dependencies:
@@ -5549,7 +5549,7 @@ snapshots:
 
   '@lumino/messaging@2.0.3':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/collections': 2.0.3
 
   '@lumino/polling@2.1.4':
@@ -5562,16 +5562,16 @@ snapshots:
 
   '@lumino/signaling@2.1.4':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/coreutils': 2.2.1
 
   '@lumino/virtualdom@2.0.3':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
 
   '@lumino/widgets@2.7.1':
     dependencies:
-      '@lumino/algorithm': 2.0.3
+      '@lumino/algorithm': 2.0.4
       '@lumino/commands': 2.3.2
       '@lumino/coreutils': 2.2.1
       '@lumino/disposable': 2.1.4
